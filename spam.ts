@@ -8,8 +8,8 @@ import {
   parseGwei,
   type Address,
   type Hex,
-} from "viem";
-import { privateKeyToAccount } from "viem/accounts";
+} from "./node_modules/viem";
+import { privateKeyToAccount } from "./node_modules/viem/accounts";
 
 // ── Load compiled contract artifact ──────────────────────────────────────────
 const artifact = await Bun.file("out/GasBurner.sol/GasBurner.json").json();

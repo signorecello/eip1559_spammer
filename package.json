@@ -1,5 +1,5 @@
 {
-  "name": "playground",
+  "name": "gas_spammer",
   "module": "index.ts",
   "type": "module",
   "private": true,
